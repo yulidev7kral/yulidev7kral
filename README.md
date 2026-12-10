@@ -1,3 +1,4 @@
+
 <div align="center">
 
 # yulidev7kral
@@ -14,22 +15,22 @@
 
 <br><br>
 
-<!-- GitHub Puan/Skor ve Seri (Streak) Kartları -->
-<img src="https://vercel.app" height="165" />
-<img src="https://demolab.com" height="165" />
+<!-- GitHub Stats & Streak -->
+<img src="https://github-stats-extended.vercel.app/api?username=yulidev7kral&show_icons=true&theme=github_dark&hide_border=true" height="165" />
+<img src="https://streak-stats.demolab.com?user=yulidev7kral&theme=github-dark-blue&hide_border=true" height="165" />
 
 <br><br>
 
-<!-- En Çok Kullanılan Diller Kartı -->
-<img src="https://vercel.app" />
+<!-- Most Used Languages -->
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=yulidev7kral&layout=compact&theme=github_dark&hide_border=true" />
 
 <br><br>
 
-<!-- Katkı Grafiğini Yiyen Snake (Yılan) Oyunu -->
+<!-- GitHub Contribution Snake -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://githubusercontent.com" />
-  <source media="(prefers-color-scheme: light)" srcset="https://githubusercontent.com" />
-  <img alt="github-snake" src="https://githubusercontent.com" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yulidev7kral/yulidev7kral/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/yulidev7kral/yulidev7kral/output/github-snake.svg" />
+  <img alt="github-snake" src="https://raw.githubusercontent.com/yulidev7kral/yulidev7kral/output/github-snake.svg" />
 </picture>
 
 </div>
